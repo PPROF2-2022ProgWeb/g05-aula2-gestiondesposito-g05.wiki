@@ -11,19 +11,18 @@ Para ello, seguir los siguientes pasos:
 * Descargar del sitio oficial [https://nodejs.org/es/](https://nodejs.org/es/) el instalador acorde a su sistema operativo.
 
 * Instalar NodeJs. 
-* * 1. Si tienes Windows o Mac, simplemente ejecuta el instalador y ¡listo!
-
-* * 1. Si tienes Linux, la página de instalación de NodeJS ofrece los comandos para instalar en Linux. Es relativamente sencillo. 
+- Si tienes Windows o Mac, simplemente ejecuta el instalador y ¡listo!
+- Si tienes Linux, la página de instalación de NodeJS ofrece los comandos para instalar en Linux. Es relativamente sencillo. 
 
 Evaluar que la instalación fue exitosa. Para ello, ir a la línea de comandos del sistema e introducir el comando node. A continuación, el sistema mostrará por pantalla la versión de NodeJS instalada como sigue:
 
 ![image](https://user-images.githubusercontent.com/63177312/174877565-b7baca4a-1ada-4bc2-b560-6d2ca1354ccc.png)
 
-**Instalación de NodeJS por línea de comandos**
+### Instalación de NodeJS por línea de comandos
 A continuación enumeramos los pasos para instalar NodeJS por línea de comandos:
 
-* Ir a la consola DOS o “Símbolo del Sistema”.
-* Ejecutar el comando: npm install -g npm@latest
+* Ir a la consola **DOS** o “Símbolo del Sistema”.
+* Ejecutar el comando: **npm install -g npm@latest**
 
 A fin de no generar conflictos y se usen los archivos actuales y no unos viejos que puede tener instalados con anterioridad, ejecutar el comando: **npm cache clean --force**
 
@@ -33,7 +32,7 @@ Si en el proceso de instalación existen errores que impiden que se instalen alg
 
 ![image](https://user-images.githubusercontent.com/63177312/174877794-8e3ba3b1-25c6-4a0f-aec8-d9eec951cf3e.png)
 
-**¿Cómo instalar AngularCli?**
+### ¿Cómo instalar AngularCli?
 Para ello, seguir los siguientes pasos:
 
 Ir a la consola **DOS** o “Símbolo del Sistema”.
