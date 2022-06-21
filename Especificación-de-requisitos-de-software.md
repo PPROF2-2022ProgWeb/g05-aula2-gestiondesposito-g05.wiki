@@ -7,7 +7,7 @@ Gestión de Ventas
 
 <html>
 <body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}--></style>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}--></style>
 
 Fecha | Revisión | Autor | Verificado dep. Calidad.
 -- | -- | -- | --
