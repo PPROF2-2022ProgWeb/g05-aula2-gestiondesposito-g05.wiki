@@ -38,7 +38,7 @@ El sistema de facturación está apuntado a toda persona que tiene comercio onli
 
 <html>
 <body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}--></style>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}-->
 
 Nombre | Gonzalez Mario A.
 -- | --
@@ -53,7 +53,7 @@ Información de contacto | mario.gonzalez@hotmail.com.ar
 
 <html>
 <body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}--></style>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}-->
 
 Nombre | Clavaguera Abril
 -- | --
@@ -68,7 +68,7 @@ Información de contacto | abrilclavaguera@gmail.com
 
 <html>
 <body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}--></style>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}-->
 
 Nombre | Monica Beatriz ANTICH
 -- | --
@@ -83,7 +83,7 @@ Información de contacto | moniantich@yahoo.com.ar
 
 <html>
 <body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}--></style>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}-->
 
 Nombre | Zapata, Mónica Valeria.
 -- | --
@@ -98,7 +98,7 @@ Información de contacto | profemonicazapata@gmail.com
 
 <html>
 <body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}--></style>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}-->
 
 Nombre | Ferreyra Gastón Alejandro
 -- | --
