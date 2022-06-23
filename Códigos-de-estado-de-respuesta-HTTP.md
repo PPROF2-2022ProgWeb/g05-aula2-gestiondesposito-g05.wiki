@@ -107,7 +107,7 @@ El servidor no pudo encontrar el contenido solicitado. Este código de respuesta
 El método solicitado es conocido por el servidor pero ha sido deshabilitado y no puede ser utilizado. Los dos métodos obligatorios,  GET y  HEAD, nunca deben ser deshabilitados y no deben devolver este código de error.
 
 ## 406 No aceptable (en-US)
-Esta respuesta es enviada cuando el servidor, después de aplicar una  [negociación de contenido servidor-impulsado](https://developer.mozilla.org/en-US/docs/Web/HTTP/Content_negotiation#server-driven_negotiation) , no encuentra ningún contenido seguido por el criterio dado por el usuario.
+Esta respuesta es enviada cuando el servidor, después de aplicar una negociación de contenido servidor-impulsado, no encuentra ningún contenido seguido por el criterio dado por el usuario.
 
 ## 407 Se requiere autenticación de proxy (en-US)
 Esto es similar al código 401, pero la autenticación debe estar hecha a partir de un proxy.
