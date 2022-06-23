@@ -33,13 +33,13 @@ La solicitud ha tenido éxito y se ha creado un nuevo recurso como resultado de 
 ## 202 Accepted
 La solicitud se ha recibido, pero aún no se ha actuado. Es una petición "sin compromiso", lo que significa que no hay manera en HTTP que permita enviar una respuesta asíncrona que indique el resultado del procesamiento de la solicitud. Está pensado para los casos en que otro proceso o servidor maneja la solicitud, o para el procesamiento por lotes.
 
-## 203 Non-Authoritative Information](https://developer.mozilla.org/es/docs/Web/HTTP/Status/203)
+## 203 Non-Authoritative Information
 La petición se ha completado con éxito, pero su contenido no se ha obtenido de la fuente original solicitada, sino que se recoge de una copia local o de un tercero. Excepto esta condición, se debe preferir una respuesta de 200 OK en lugar de esta respuesta.
 
-## 204 Sin contenido (en-US)](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/204)
+## 204 Sin contenido (en-US)
 La petición se ha completado con éxito pero su respuesta no tiene ningún contenido, aunque los encabezados pueden ser útiles. El agente de usuario puede actualizar sus encabezados en caché para este recurso con los nuevos valores.
 
-## 205 Restablecer contenido (en-US)](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/205)
+## 205 Restablecer contenido (en-US)
 
 La petición se ha completado con éxito, pero su respuesta no contiene contenidos y además, el agente de usuario tiene que inicializar la página desde la que se realizó la petición, este código es útil por ejemplo para páginas con formularios cuyo contenido debe borrarse después de que el usuario lo envie.
 
