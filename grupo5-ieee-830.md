@@ -12,11 +12,11 @@ Gestión de Ventas
 
 Fecha | Revisión | Autor | Verificado dep. Calidad.
 -- | -- | -- | --
-21-jun-2022 | REV-01 | Gonzalez Mario A | Scrum Master
-21-jun-2022 | REV-01 | Ferreyra Gastón A | Agile Team
-21-jun-2022 | REV-01 | Clavaguera Abri | Agile Team
-21-jun-2022 | REV-01 | Zapata, Mónica V | Agile Team
-21-jun-2022 | REV-01 | Monica Beatriz ANTICH | Agile Team
+21-jun-2022 | REV-01 | Gonzalez Mario A | Development Team
+21-jun-2022 | REV-01 | Ferreyra Gastón A | Scrum Master
+21-jun-2022 | REV-01 | Clavaguera Abri | Development Team
+21-jun-2022 | REV-01 | Zapata, Mónica V | Development Team
+21-jun-2022 | REV-01 | Monica Beatriz ANTICH | Development Team
 
 <!--EndFragment-->
 </body>
