@@ -42,6 +42,24 @@ export function httpTranslateLoader(http:HttpClient) {
 ![image](https://user-images.githubusercontent.com/63177312/177863497-ec2b9728-2341-4bba-8270-f17d0f0ab97a.png)
 
 
+## Cuarto Paso: introducir los Import
 
+  imports: [
+    BrowserModule,
+    AppRoutingModule,
+    HttpClientModule,
+    TranslateModule.forRoot({
+      loader: {
+        provide: TranslateLoader,
+        useFactory: httpTranslateLoader,
+        deps: [HttpClient]
+      }
+    })
+  ],
 
+![image](https://user-images.githubusercontent.com/63177312/177864146-97ecf189-2d88-4efa-aaa4-1cb194ac1866.png)
+
+## Quinto Paso: crear una carpeta dentro de **assets** con el nombre **i18n** y los archivos con los idiomas que necesites traducir
+
+![image](https://user-images.githubusercontent.com/63177312/177864679-28ba3312-b8aa-40e3-a431-a579f66ed7c4.png)
 
