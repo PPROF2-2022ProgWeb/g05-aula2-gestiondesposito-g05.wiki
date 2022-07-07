@@ -32,6 +32,15 @@ Importamos estas tres librerías
 
 ## Tercer Paso: Crear una Función de soporte 
 
+//AOT Sopoerte de compilacion
+
+export function httpTranslateLoader(http:HttpClient) {
+  return new TranslateHttpLoader(http);
+  
+}
+
+![image](https://user-images.githubusercontent.com/63177312/177863497-ec2b9728-2341-4bba-8270-f17d0f0ab97a.png)
+
 
 
 
