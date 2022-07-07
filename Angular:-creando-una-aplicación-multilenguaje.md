@@ -63,3 +63,47 @@ export function httpTranslateLoader(http:HttpClient) {
 
 ![image](https://user-images.githubusercontent.com/63177312/177864679-28ba3312-b8aa-40e3-a431-a579f66ed7c4.png)
 
+## Sexto Paso: En cada archivo introducir un objeto Json en cada archivo con su traducción correspondiente
+
+* em.json
+
+{
+    "Idioma":"Title",
+    "TextoIdioma":"English"
+}
+
+![image](https://user-images.githubusercontent.com/63177312/177865511-c42419aa-a3ce-43b2-a37d-fe55f6cc3125.png)
+
+
+es.json
+
+{
+    "Idioma":"Título",
+    "TextoIdioma":"Español"
+}
+
+![image](https://user-images.githubusercontent.com/63177312/177865545-bb82f46f-90de-4add-be86-5f6a04a7dab7.png)
+
+
+## Sexptimo Paso: Implementar los servicios
+
+ir a los componentes y cargamos la libreria y el contrucytor
+
+libreia
+
+import { TranslateService } from '@ngx-translate/core';
+
+constructor
+
+ constructor(
+    public translate: TranslateService
+  ) {
+    translate.addLangs(['en', 'es']);
+    const lang = translate.getBrowserLang()
+    if( (lang !== 'es') && ( lang !== 'en') ){
+      translate.setDefaultLang('en');
+    }
+  }
+
+![image](https://user-images.githubusercontent.com/63177312/177866792-39936f8b-aee0-4963-bde9-407a5a46363f.png)
+
