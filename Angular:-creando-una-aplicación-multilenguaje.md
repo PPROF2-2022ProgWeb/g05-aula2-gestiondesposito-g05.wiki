@@ -107,3 +107,22 @@ constructor
 
 ![image](https://user-images.githubusercontent.com/63177312/177866792-39936f8b-aee0-4963-bde9-407a5a46363f.png)
 
+## Paso 8: Agregando cambio de idioma
+dentro del nava agrego el siguiente codigo
+
+  <span class="form-inline">
+    <select
+        class="form-control"
+        #selectedLang
+        (change)="switchLang(selectedLang.value)">
+      <option *ngFor="let language of translate.getLangs()"
+        [value]="language"
+        [selected]="language === translate.currentLang">
+        {{ language }}
+      </option>
+    </select>
+  </span>
+
+![image](https://user-images.githubusercontent.com/63177312/177909101-2e806361-1ef1-48f3-8b96-359478a13845.png)
+
+
