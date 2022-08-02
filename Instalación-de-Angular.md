@@ -32,14 +32,19 @@ Si en el proceso de instalación existen errores que impiden que se instalen alg
 
 ![image](https://user-images.githubusercontent.com/63177312/174877794-8e3ba3b1-25c6-4a0f-aec8-d9eec951cf3e.png)
 
+![image](https://user-images.githubusercontent.com/63177312/182285562-c1cf0e9c-e9c5-4d6c-ba9c-0f9c57b0b98d.png)
+
+
 ### ¿Cómo instalar AngularCli?
 Para ello, seguir los siguientes pasos:
 
 Ir a la consola **DOS** o “Símbolo del Sistema”.
-Ejecutar el comando: **npm install -g @angular/cli@lastest  **
+Ejecutar el comando: **npm install -g @angular/cli **
 
-![image](https://user-images.githubusercontent.com/63177312/174877913-4b88ea7f-acb8-41c2-827e-f69bf1d7b405.png)
+![image](https://user-images.githubusercontent.com/63177312/182285333-d6d1d1b4-f583-4676-ae0c-bfc56188e937.png)
+
 
 Evaluar que la instalación fue exitosa. Para ello ejecutar el comando: **ng --version**
 
-![image](https://user-images.githubusercontent.com/63177312/174877993-174ca98e-83d6-4d3c-84c0-4d719cf66576.png)
+![image](https://user-images.githubusercontent.com/63177312/182285428-25ddb586-0d52-4dc2-a1a0-6621a46cf7a9.png)
+
